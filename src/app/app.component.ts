@@ -7,4 +7,13 @@ import { Component } from '@angular/core';
 })
 export class AppComponent {
   title = 'MTDirectives';
+
+  str : string = ''
+  onLower(msg : string){
+    this.str = msg
+  }
+  str2 : string = ''
+  onEmitInfo(msg : string){
+    this.str2 = msg
+  }
 }
